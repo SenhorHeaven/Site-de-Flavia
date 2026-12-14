@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bia Santos ponto a ponto | Decoração em crochê feita à mão</title>
+  <meta name="description" content="Tapetes, porta-copos, centros de mesa e outras peças de crochê feitas à mão para deixar sua casa mais aconchegante. Encomende pelo WhatsApp.">
+  <meta name="theme-color" content="#5B2A4A">
+
+  <!-- Prévia do link ao compartilhar (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Bia Santos ponto a ponto">
+  <meta property="og:title" content="Bia Santos ponto a ponto | Decoração em crochê feita à mão">
+  <meta property="og:description" content="Tapetes, caminhos de mesa, sousplats e porta-copos de crochê, feitos à mão e sob encomenda.">
+  <meta property="og:image" content="img/produtos/caminho-de-mesa-flor.jpg">
+
+  <!-- Ícone da aba: monograma BS -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%235B2A4A'/%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%23E0A526' stroke-width='1.2'/%3E%3Ctext x='20' y='25.5' text-anchor='middle' font-family='Georgia,serif' font-size='15' fill='%23F7F1F3'%3EBS%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="pular" href="#catalogo">Pular para o catálogo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="barra" id="topo">
+    <div class="topo__barra">
+      <a class="marca" href="#topo" aria-label="Bia Santos ponto a ponto, início">
+        <span class="marca__icone" aria-hidden="true">BS</span>
+        <span class="marca__texto">
+          <span class="marca__nome">Bia Santos</span>
+          <span class="marca__sub">ponto a ponto</span>
+        </span>
+      </a>
+
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navegação principal">
+        <a href="#catalogo">Peças</a>
+        <a href="#encomenda">Como encomendar</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="topo">
+    <!-- Banner principal -->
+    <section class="hero" aria-label="Destaques">
+      <div class="hero__texto">
+        <h1>Crochê feito à mão para deixar sua casa mais aconchegante</h1>
+        <p>Tapetes, porta-copos, centros de mesa e muito mais, feitos um ponto de cada vez, nas cores que combinam com o seu lar.</p>
+        <div class="hero__acoes">
+          <a class="btn btn--cheio" href="#catalogo">Ver as peças</a>
+          <a class="btn btn--linha js-whats" href="#" target="_blank" rel="noopener">Fazer uma encomenda</a>
+        </div>
+
+        <ul class="garantias">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V5.5a1.5 1.5 0 0 1 3 0V10m0-.5v-6a1.5 1.5 0 0 1 3 0v6m0-1a1.5 1.5 0 0 1 3 0V11m0 0a1.5 1.5 0 0 1 3 0v4a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L3.2 15a1.6 1.6 0 0 1 2.4-2.1L7 14.3"/></svg>
+            Feito à mão
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1 0 1.6-.8 1.6-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5C21 6.4 17 3 12 3Z"/><circle cx="7.5" cy="11.5" r="1.2"/><circle cx="10.5" cy="7.5" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg>
+            Cores do seu jeito
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg>
+            Atendimento direto com a Bia
+          </li>
+        </ul>
+      </div>
+
+      <div class="banner" aria-roledescription="carrossel" aria-label="Categorias em destaque">
+        <div class="banner__trilho" id="banner-trilho"></div>
+        <div class="banner__pontos" id="banner-pontos" role="tablist" aria-label="Escolher destaque"></div>
+      </div>
+    </section>
+
+    <div class="ponto-corrente ponto-corrente--hero" aria-hidden="true"></div>
+  </div>
+
+  <main>
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="secao catalogo" id="catalogo" aria-labelledby="catalogo-titulo">
+      <div class="secao__cabeca">
+        <h2 id="catalogo-titulo">Nossas peças</h2>
+        <p>Cada peça é feita sob encomenda. Cores e tamanhos podem ser ajustados para você.</p>
+      </div>
+
+      <ul class="grade" id="grade" aria-live="polite"></ul>
+    </section>
+
+    <div class="ponto-corrente" aria-hidden="true"></div>
+
+    <!-- ============ COMO ENCOMENDAR ============ -->
+    <section class="secao encomenda" id="encomenda" aria-labelledby="encomenda-titulo">
+      <div class="secao__cabeca">
+        <h2 id="encomenda-titulo">Como encomendar</h2>
+        <p>Tudo é combinado direto com a Bia, pelo WhatsApp.</p>
+      </div>
+
+      <ol class="passos">
+        <li>
+          <h3>Escolha a peça</h3>
+          <p>Veja o catálogo e anote a peça que você gostou.</p>
+        </li>
+        <li>
+          <h3>Combine os detalhes</h3>
+          <p>Escolha cores, tamanho e quantidade. A Bia mostra as opções de linha disponíveis.</p>
+        </li>
+        <li>
+          <h3>Acompanhe a produção</h3>
+          <p>Sua peça é feita à mão. O prazo é informado na hora do pedido.</p>
+        </li>
+        <li>
+          <h3>Receba em casa</h3>
+          <p>Combine a entrega ou a retirada e aproveite sua peça nova.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="sobre__dentro">
+        <div class="sobre__titulo">
+          <h2 id="sobre-titulo">Sobre mim</h2>
+          <div class="ponto-corrente" aria-hidden="true"></div>
+        </div>
+
+        <div class="sobre__texto">
+          <p class="sobre__abertura">Oi, eu sou a Bia. Tudo aqui começa com uma agulha, um novelo e muita vontade de deixar a casa de alguém mais bonita.</p>
+
+          <p>O crochê entrou na minha vida como um passatempo e, ponto a ponto, virou paixão e trabalho. Foi assim que nasceu o nome da loja: cada peça é construída devagar, uma laçada depois da outra, até virar um tapete, um caminho de mesa ou um sousplat pronto para fazer parte do seu dia a dia.</p>
+
+          <p>Eu faço tudo à mão e sob encomenda. Isso quer dizer que a sua peça é feita pensando em você: dá para escolher as cores, ajustar o tamanho e combinar cada detalhe comigo antes de começar.</p>
+
+          <blockquote class="sobre__citacao">
+            Gosto de imaginar que cada peça leva um pouco de carinho para a casa de quem recebe.
+          </blockquote>
+
+          <ul class="sobre__compromissos">
+            <li>
+              <h3>Feito à mão</h3>
+              <p>Cada ponto é feito por mim, sem pressa.</p>
+            </li>
+            <li>
+              <h3>Do seu jeito</h3>
+              <p>Cores e tamanhos combinados com você.</p>
+            </li>
+            <li>
+              <h3>Peça única</h3>
+              <p>Por ser artesanal, nenhuma sai igual à outra.</p>
+            </li>
+          </ul>
+
+          <p class="sobre__assinatura">Com carinho,<span>Bia Santos</span></p>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="rodape" id="contato">
+    <div class="ponto-corrente ponto-corrente--claro" aria-hidden="true"></div>
+
+    <div class="rodape__grade">
+      <div class="rodape__marca">
+        <span class="marca__nome">Bia Santos</span>
+        <span class="marca__sub">ponto a ponto</span>
+        <p>Decoração em crochê feita à mão, sob encomenda.</p>
+      </div>
+
+      <div class="rodape__bloco">
+        <h2>Fale com a gente</h2>
+        <ul class="contatos">
+          <li>
+            <a class="js-whats" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              <span>WhatsApp <small class="js-whats-texto"></small></span>
+            </a>
+          </li>
+          <li>
+            <a class="js-insta" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.1a5.8 5.8 0 0 0-1.6-4.1 5.8 5.8 0 0 0-4.1-1.6C14.6 1.3 9.4 1.3 7.8 1.4A5.8 5.8 0 0 0 3.7 3 5.8 5.8 0 0 0 2 7.1c-.1 1.6-.1 6.8 0 8.4a5.8 5.8 0 0 0 1.6 4.1 5.8 5.8 0 0 0 4.1 1.6c1.6.1 6.8.1 8.4 0a5.8 5.8 0 0 0 4.1-1.6 5.8 5.8 0 0 0 1.6-4.1c.2-1.6.2-6.8.1-8.4Zm-2.1 10.1a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.5 3.9c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z"/></svg>
+              <span>Instagram <small class="js-insta-texto"></small></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="rodape__bloco">
+        <h2>Navegue</h2>
+        <ul class="rodape__links">
+          <li><a href="#catalogo">Peças</a></li>
+          <li><a href="#encomenda">Como encomendar</a></li>
+          <li><a href="#sobre">Sobre mim</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="rodape__direitos">© <span id="ano"></span> Bia Santos ponto a ponto. Feito à mão com carinho.</p>
+  </footer>
+
+  <!-- Janela de detalhes da peça (abre ao clicar num item) -->
+  <dialog class="detalhe" id="detalhe" aria-labelledby="detalhe-nome">
+    <div class="detalhe__caixa">
+      <figure class="detalhe__foto"><img src="" alt=""></figure>
+      <div class="detalhe__info">
+        <p class="detalhe__cat"></p>
+        <h2 class="detalhe__nome" id="detalhe-nome"></h2>
+        <p class="detalhe__desc"></p>
+        <p class="detalhe__preco"></p>
+        <p class="detalhe__nota">Feito à mão, sob encomenda. Cores e tamanhos podem ser ajustados para você.</p>
+      </div>
+      <button type="button" class="detalhe__fechar" aria-label="Fechar detalhes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
