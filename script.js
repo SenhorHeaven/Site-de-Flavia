@@ -28,11 +28,11 @@ const PRODUTOS = [
   { nome: "Tapete oval vinho com flores",      categoria: "tapetes",      preco: 65.00, foto: "img/produtos/tapete-oval-vinho.jpg",            descricao: "Vinho e cru, com flores rosas no centro." },
   { nome: "Jogo de banheiro vermelho",         categoria: "banheiro",     preco: 140.00, foto: "img/produtos/jogo-de-banheiro-vermelho.jpg",    descricao: "Três peças: tapete, contorno e tampa do vaso." },
   { nome: "Porta-copos branco e dourado",      categoria: "porta-copos",  preco: 7.00, foto: "img/produtos/porta-copos-branco-dourado.jpg",   descricao: "Pétalas em relevo com detalhe dourado." },
-  { nome: "Centro de mesa verde e dourado",    categoria: "centro-mesa",  preco: 34.90, foto: "img/produtos/centro-de-mesa-verde-dourado.jpg", descricao: "Verde, branco e estrela dourada no centro." },
+  { nome: "Centro de mesa natalino",           categoria: "centro-mesa",  preco: 49.00, foto: "img/produtos/centro-de-mesa-natal.jpg",         descricao: "Vermelho, verde e branco com acabamento dourado." },
   { nome: "Centro de mesa rosa",               categoria: "centro-mesa",  preco: 49.99, foto: "img/produtos/centro-de-mesa-rosa.jpg",          descricao: "Rosa e cru, com botões de flor em volta." },
   { nome: "Caminho de mesa com flor",          categoria: "caminho-mesa", preco: 99.90, foto: "img/produtos/caminho-de-mesa-flor.jpg",         descricao: "Cru, com flor vinho em relevo e folhas verdes." },
   { nome: "Caminho de mesa vinho",             categoria: "caminho-mesa", preco: 70.00, foto: "img/produtos/caminho-de-mesa-vinho.jpg",        descricao: "Vinho e branco, com miolo verde." },
-  { nome: "Sousplat natalino",                 categoria: "sousplat",     preco: 49.00, foto: "img/produtos/sousplat-natal.jpg",               descricao: "Vermelho, verde e branco com acabamento dourado." },
+  { nome: "Sousplat verde e dourado",          categoria: "sousplat",     preco: 34.90, foto: "img/produtos/sousplat-verde-dourado.jpg",       descricao: "Verde, branco e estrela dourada no centro." },
   { nome: "Sousplat ameixa e dourado",         categoria: "sousplat",     preco: 29.90, foto: "img/produtos/sousplat-ameixa-dourado.jpg",      descricao: "Cor ameixa com contorno dourado." },
 ];
 
